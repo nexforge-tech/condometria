@@ -1,0 +1,6 @@
+{
+  "name": "CondoMetria — Gestão Inteligente de Consumo Condominial",
+  "description": "Plataforma SaaS para automação de leitura de medidores por IA, cálculo de consumo, rateio de contas e demonstrativos condominiais.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
